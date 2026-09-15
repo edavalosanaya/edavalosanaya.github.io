@@ -45,11 +45,11 @@ const PUBLICATIONS: PublicationCardProps[] = [
       "WEBEYETRACK: Scalable Eye‑Tracking for the Browser via On‑Device Few‑Shot Personalization",
     authors:
       "E. Davalos, Y. Zhang, N. Srivastava, Y. Thatigotla, J. A. Salas, S. McFadden, S.-J. Cho, A. Goodwin, A. TS, G. Biswas",
-    venue: "arXiv",
-    year: 2025,
+    venue: "ECCV",
+    year: 2026,
     links: [
       { label: "Website", href: "https://redforestai.github.io/WebEyeTrack/" },
-      { label: "Paper", href: "https://arxiv.org/abs/2508.19544" },
+      { label: "Paper", href: "https://link.springer.com/chapter/10.1007/978-3-032-37550-6_26" },
       { label: "Code", href: "https://github.com/RedForestAi/WebEyeTrack" },
     ],
     imageSrc: "/paper_teasers/WebEyeTrack_AAAI2026.png",
