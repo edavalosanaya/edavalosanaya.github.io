@@ -235,6 +235,7 @@ const CONTACT = {
   ],
   office: "CSCI, Room 270B",
   email: "davalosedu515@trinity.edu",
+  note: "Research and mentorship inquiries are open to Trinity University undergraduates only. I am unable to respond to requests from prospective graduate students, students at other institutions, or external applicants.",
 };
 
 // Teaching grouped by term; add/swap terms as needed
@@ -379,6 +380,9 @@ export function HomePage() {
                     <a className="underline" href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
                   </p>
                 </div>
+                <p className="mt-3 border-t pt-3 text-xs text-muted-foreground">
+                  {CONTACT.note}
+                </p>
               </div>
             </section>
 
