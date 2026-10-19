@@ -16,6 +16,7 @@ type NavItem =
 
 const NAV_ITEMS: NavItem[] = [
   { label: "Home", to: "/", end: true },
+  { label: "Ailurus Lab", href: "https://ailuruslab.github.io", external: true },
   { label: "Marble Labs", href: "https://getmarble.github.io", external: true },
   // { label: "Research", to: "/research" },
   // { label: "Students", to: "/students" },
