@@ -22,10 +22,28 @@ const PROFILE = {
     "On‑device ML",
     "Learning Analytics",
   ],
-  cvPdf: "/CVs/Eduardo-Davalos-CV_Apr18_2026.pdf", // place under docs/public/
+  cvPdf: "/CVs/Eduardo_CV_Dec8_2026.pdf", // place under docs/public/
 };
 
 const PUBLICATIONS: PublicationCardProps[] = [
+  {
+    title:
+      "Does AI Assistance Leave a Temporal Fingerprint? Detecting Overreliance in AI-Assisted Writing and Programming",
+    authors:
+      "E. Davalos, Y. Zhang",
+    venue: "AHFE",
+    year: 2026,
+    links: [
+      { label: "Website", href: "https://ailuruslab.github.io/AITemporalFingerprint_AHFE2026/" },
+      { label: "Paper", href: "https://doi.org/10.54941/ahfe1008353" },
+      { label: "arXiv", href: "https://arxiv.org/abs/2609.17883" },
+      { label: "Code", href: "https://github.com/AilurusLab/AITemporalFingerprint_AHFE2026" },
+      { label: "Video", href: "https://youtu.be/ewHm234OpqY" },
+      { label: "Presentation", href: "/presentations/AHFE2026.pdf" },
+    ],
+    imageSrc: "/paper_teasers/AITemporalFingerprint_AHFE2026.png",
+    imageAlt: "Title slide of the AHFE 2026 talk: keystroke timeline with an AI insertion highlighted"
+  },
   {
     title:
       "AI Misuse in Education Is a Measurement Problem: Toward a Learning Visibility Framework",
